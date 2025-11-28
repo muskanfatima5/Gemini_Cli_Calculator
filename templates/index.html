@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <h1 class="title">Calculator</h1>
+
+      <div class="display" id="display">0</div>
+
+      <div class="keys">
+        <button data-action="clear">C</button>
+        <button data-action="back">←</button>
+        <button data-action="percent">%</button>
+        <button data-value="/">÷</button>
+
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button data-value="*">×</button>
+
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button data-value="-">−</button>
+
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button data-value="+">+</button>
+
+        <button data-value="0" class="wide">0</button>
+        <button data-value=".">.</button>
+        <button data-action="equals">=</button>
+      </div>
+
+      <div class="result-line" id="resultLine" hidden>
+        <span>Result:</span>
+        <strong id="resultText"></strong>
+      </div>
+
+      <div class="note">
+        <small>Supports parentheses, decimals, + - * / % and exponentiation (use <code>**</code>).</small>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
